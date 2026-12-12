@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Christmas in My Family – Masaya, Nicaragua</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,700;1,9..144,500&family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="snow"></canvas>
+  <canvas id="fireworks"></canvas>
+  <div class="lights"></div>
+
+  <main class="deck">
+
+    <!-- 1 -->
+    <section class="slide" data-fw="1">
+      <div class="hero">
+        <p class="tag">Merry Christmas · Feliz Navidad</p>
+        <h1>Christmas in My Family</h1>
+        <p class="sub">Masaya, Nicaragua</p>
+        <div class="tree">
+          <span class="star">★</span>
+          <span class="t t1"></span><span class="t t2"></span><span class="t t3"></span>
+          <span class="trunk"></span>
+          <i class="ball b1"></i><i class="ball b2"></i><i class="ball b3"></i><i class="ball b4"></i>
+        </div>
+        <p class="hint">Press → or swipe to start</p>
+      </div>
+    </section>
+
+    <!-- 2 -->
+    <section class="slide">
+      <div class="two">
+        <div>
+          <h2>Good morning, teacher and classmates.</h2>
+          <p class="lead">Today I want to talk about Christmas traditions in my family.</p>
+          <p>I have family in Masaya, Nicaragua, and every Christmas we enjoy special moments together.</p>
+        </div>
+        <div class="scene">
+          <span class="moon">🌙</span>
+          <span class="st s1">✦</span><span class="st s2">✦</span><span class="st s3">✦</span>
+          <span class="house">🏡</span>
+          <span class="smoke">☁️</span>
+          <div class="ground"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 -->
+    <section class="slide">
+      <h2>What we do at Christmas</h2>
+      <p class="lead small">Tap each tradition.</p>
+      <div class="traditions">
+        <div class="chips">
+          <button class="chip on" data-k="food">🍽️ Delicious food</button>
+          <button class="chip" data-k="gifts">🎁 Presents</button>
+          <button class="chip" data-k="deco">🎄 Decorations</button>
+          <button class="chip" data-k="fire">🎆 Fireworks</button>
+          <button class="chip" data-k="music">🎶 Music & laughs</button>
+        </div>
+        <div class="panel" id="panel"></div>
+      </div>
+      <button class="boom" id="boom">🎆 Launch fireworks</button>
+    </section>
+
+    <!-- 4 -->
+    <section class="slide">
+      <div class="two rev">
+        <div class="giftwrap">
+          <div class="gift" id="gift" tabindex="0" role="button" aria-label="Open the present">
+            <div class="lid"><i class="bow"></i></div>
+            <div class="box"></div>
+            <span class="surprise">🎉</span>
+          </div>
+          <p class="hint">Tap the present!</p>
+        </div>
+        <div>
+          <h2>My favorite things</h2>
+          <ul class="fav">
+            <li><span>🍽️</span> Sharing dinner with my family</li>
+            <li><span>🎁</span> Opening presents</li>
+          </ul>
+          <p>These traditions make me very happy.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 -->
+    <section class="slide">
+      <h2>In the future…</h2>
+      <p class="big">I would like to continue these traditions and create more beautiful memories with my family.</p>
+      <div class="ornaments">
+        <div class="orn o1"><i></i><b>🎄</b></div>
+        <div class="orn o2"><i></i><b>⭐</b></div>
+        <div class="orn o3"><i></i><b>🔔</b></div>
+        <div class="orn o4"><i></i><b>❤️</b></div>
+        <div class="orn o5"><i></i><b>🎁</b></div>
+      </div>
+    </section>
+
+    <!-- 6 -->
+    <section class="slide">
+      <h2>For me, Christmas is about…</h2>
+      <div class="words">
+        <span>Happiness</span><span>Family</span><span>Love</span><span>Sharing special moments</span>
+      </div>
+    </section>
+
+    <!-- 7 -->
+    <section class="slide" data-fw="1">
+      <div class="hero">
+        <h1>Thank you for your attention!</h1>
+        <p class="sub">Merry Christmas 🎄</p>
+        <button class="boom" id="boom2">🎆 One more firework</button>
+      </div>
+    </section>
+  </main>
+
+  <nav class="nav">
+    <button id="prev" aria-label="Previous">←</button>
+    <div class="dots" id="dots"></div>
+    <button id="next" aria-label="Next">→</button>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
